@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="adminGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#adminGrad)" />
+  <!-- Hair back -->
+  <path d="M40,55 Q60,15 80,55" fill="#64748b" />
+  <!-- Face/Skin -->
+  <circle cx="60" cy="52" r="22" fill="#fed7aa" />
+  <!-- Hair front (grey/silver) -->
+  <path d="M38,50 Q48,22 65,30 Q80,22 82,50 Q75,38 60,38 Q45,38 38,50" fill="#64748b" />
+  <!-- Glasses -->
+  <rect x="45" y="47" width="12" height="8" rx="2" fill="none" stroke="#fbbf24" stroke-width="2" />
+  <rect x="63" y="47" width="12" height="8" rx="2" fill="none" stroke="#fbbf24" stroke-width="2" />
+  <line x1="57" y1="51" x2="63" y2="51" stroke="#fbbf24" stroke-width="2" />
+  <!-- Eyes -->
+  <circle cx="51" cy="51" r="1.5" fill="#0f172a" />
+  <circle cx="69" cy="51" r="1.5" fill="#0f172a" />
+  <!-- Smile -->
+  <path d="M54,61 Q60,66 66,61" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
+  <!-- Neck -->
+  <rect x="55" y="70" width="10" height="12" fill="#fdba74" rx="2" />
+  <!-- Suit/Tuxedo -->
+  <path d="M30,95 C30,85 40,78 60,78 C80,78 90,85 90,95 L90,115 L30,115 Z" fill="#1e1b4b" />
+  <!-- Golden Tie -->
+  <path d="M57,82 L63,82 L65,98 L60,108 L55,98 Z" fill="#eab308" />
+  <!-- Collar -->
+  <path d="M48,78 L60,88 L72,78" fill="none" stroke="#f1f5f9" stroke-width="2.5" />
+</svg>

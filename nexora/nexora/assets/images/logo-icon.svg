@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <!-- Main Ribbon Gradient -->
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    
+    <!-- Highlights/Shading -->
+    <linearGradient id="shadeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d8b4fe" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Stylized Letter 'N' Ribbon -->
+  <!-- Left Vertical Pillar & Curve -->
+  <path d="M30,35 C30,22 42,20 42,32 L42,75 C42,85 30,85 30,75 Z" fill="url(#logoGrad)" />
+  
+  <!-- Diagonal Ribbon Sweep -->
+  <path d="M30,32 C30,22 45,24 55,38 L72,62 C78,70 82,78 82,70 L82,42 C82,32 72,32 72,42 L72,65 L50,35 C42,24 30,22 30,32 Z" fill="url(#logoGrad)" />
+  
+  <!-- Overlap Highlight to give 3D effect -->
+  <path d="M30,32 C34,26 42,24 45,35 L62,60 C66,66 70,72 72,70 L72,67 L50,37 C42,26 34,26 30,32 Z" fill="url(#shadeGrad)" />
+
+  <!-- Floating Digital Pixels (Top Right of N) -->
+  <rect x="70" y="24" width="8" height="8" rx="1.5" fill="#a855f7" />
+  <rect x="80" y="28" width="6" height="6" rx="1.2" fill="#7c3aed" />
+  <rect x="76" y="16" width="5" height="5" rx="1" fill="#c084fc" />
+  <rect x="86" y="20" width="4" height="4" rx="0.8" fill="#6b21a8" />
+  <rect x="80" y="38" width="5" height="5" rx="1" fill="#7c3aed" />
+  <rect x="88" y="34" width="3.5" height="3.5" rx="0.8" fill="#581c87" />
+</svg>

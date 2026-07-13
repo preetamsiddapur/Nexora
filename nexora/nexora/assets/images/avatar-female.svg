@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="femaleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#femaleGrad)" />
+  <!-- Hair back/long -->
+  <path d="M35,60 C32,95 40,105 40,105 C40,105 80,105 80,105 C80,105 88,95 85,60" fill="#475569" />
+  <!-- Face/Skin -->
+  <circle cx="60" cy="52" r="22" fill="#fed7aa" />
+  <!-- Hair front/bangs -->
+  <path d="M38,48 C38,30 50,24 60,26 C70,24 82,30 82,48 C82,35 75,32 60,32 C45,32 38,35 38,48" fill="#334155" />
+  <!-- Eyes -->
+  <circle cx="53" cy="52" r="2" fill="#0f172a" />
+  <circle cx="67" cy="52" r="2" fill="#0f172a" />
+  <!-- Smile -->
+  <path d="M54,60 Q60,65 66,60" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
+  <!-- Neck -->
+  <rect x="56" y="70" width="8" height="12" fill="#fdbaf4" rx="2" />
+  <!-- Shirt/Dress -->
+  <path d="M30,95 C30,85 42,78 60,78 C78,78 90,85 90,95 L90,115 L30,115 Z" fill="#475569" />
+  <!-- Collar/V-neck -->
+  <path d="M48,78 L60,88 L72,78" fill="none" stroke="#f1f5f9" stroke-width="2.5" />
+  <!-- Necklace -->
+  <circle cx="60" cy="80" r="6" fill="none" stroke="#fbbf24" stroke-width="1.5" />
+</svg>
